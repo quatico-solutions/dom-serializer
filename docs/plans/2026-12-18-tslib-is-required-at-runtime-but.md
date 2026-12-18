@@ -6,6 +6,7 @@
 
 - **State:** Approved
 - **Type:** bug
+- **Sprint:** ship-0-6-4
 - **Issue:** #8
 - **Assignee:** jwloka
 - **Review:** in-session
