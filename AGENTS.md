@@ -56,10 +56,12 @@ Serializes a complete DOM structure, including shadow DOM and slotted content, i
 - **Definition of Done:** lint, test, build, license:check
 - **Git host:** github
 - **Tracker:** github-issues
+- **Sprint owner:** plot
 - **CI:** github-actions
 - **Worktree root:** .worktrees
 - **Board port:** 7778
 - **People:** jwloka = Jan Wloka
+- **Fleet label:** com.plot-pm.fleetd.dom-serializer
 - **Worker command:** PLOT_UNATTENDED=1 plot-worker-loop.sh
 - **Idea command:** PLOT_UNATTENDED=1 CLAUDE_CODE_AUTO_COMPACT_WINDOW=200000 claude -p --model sonnet ${PLOT_AGENT_SETTINGS:+--settings "$PLOT_AGENT_SETTINGS"} --strict-mcp-config --permission-mode bypassPermissions
 - **Implement command:** PLOT_UNATTENDED=1 CLAUDE_CODE_AUTO_COMPACT_WINDOW=200000 claude -p --model opus ${PLOT_AGENT_SETTINGS:+--settings "$PLOT_AGENT_SETTINGS"} --strict-mcp-config --permission-mode bypassPermissions
