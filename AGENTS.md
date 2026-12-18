@@ -74,4 +74,5 @@ Serializes a complete DOM structure, including shadow DOM and slotted content, i
      Definition of Done: confirmed
      Git host: the remote
      CI: confirmed
-     Commit style: corrected by hand — the probe proposed arlo-colon from 2 of 68 subjects; 45 of 62 non-merge subjects use the space form-->
+     Commit style: corrected by hand — the probe proposed arlo-colon from 2 of 68 subjects; 45 of 62 non-merge subjects use the space form
+-->
