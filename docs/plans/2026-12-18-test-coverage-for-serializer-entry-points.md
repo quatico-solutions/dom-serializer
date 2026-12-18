@@ -9,7 +9,7 @@
 - **Sprint:** ship-0-6-4
 - **Assignee:** jwloka
 - **Review:** in-session
-- **Impl:** same branch
+- **Impl:** own branches
 - **Approved:** 2026-12-18, jwloka, in-session
 
 ## Changelog
@@ -52,9 +52,9 @@ The plan changes no source file; the new tests pin this existing behaviour:
 
 ## Slices
 
-### Entry-point specs (Branch: infra/test-coverage-for-serializer-entry-points)
+### Entry-point specs (Branch: infra/serializer-entry-point-specs)
 
-- `infra/test-coverage-for-serializer-entry-points` — Add `DomSerializer.spec.ts`, `createSerializer.spec.ts`, `serializer.spec.ts` and the two missing cases in `renderToString.spec.ts` and `renderNode.spec.ts` <!-- builds: DomSerializer.spec.ts, createSerializer.spec.ts, serializer.spec.ts -->
+- `infra/serializer-entry-point-specs` — Add `DomSerializer.spec.ts`, `createSerializer.spec.ts`, `serializer.spec.ts` and the two missing cases in `renderToString.spec.ts` and `renderNode.spec.ts` <!-- builds: DomSerializer.spec.ts, createSerializer.spec.ts, serializer.spec.ts -->
 
 ## Notes
 
