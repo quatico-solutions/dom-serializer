@@ -26,7 +26,7 @@ One spec file beside each entry point, following the repository's layout (`rende
 
 1. `src/DomSerializer.spec.ts` — `test()` returns `true` for an element and a text node, and `false` for `null`, `undefined`, a string, a number and a plain object. `print()` renders an element through `renderToString` with the constructor options, e.g. `new DomSerializer({ filterTags: ["p"] })` drops a `<p>` child; assert with `toMatchInlineSnapshot`.
 2. `src/createSerializer.spec.ts` — `createSerializer(options)` returns a `DomSerializer` instance, and its output equals the default serializer's output for the same element, which pins that `options` is ignored today.
-3. `src/serializer.spec.ts` — the module export is a `DomSerializer` instance, and `expect.addSnapshotSerializer()` with it renders an element with a shadow root through `toMatchInlineSnapshot`, which is the path consumers use.
+3. `src/serializer.spec.ts` — loaded with `jest.requireActual<DomSerializer>("./serializer")`; the module export is a `DomSerializer` instance, and `expect.addSnapshotSerializer()` with it renders an element with a shadow root through `toMatchInlineSnapshot`, which is the path consumers use.
 4. `src/renderToString.spec.ts` — a text node and `null` return `""`.
 5. `src/renderNode.spec.ts` — a comment node renders as `<!--text-->` with `filterComments: false`, and as `""` with the default.
 
@@ -45,7 +45,7 @@ The plan changes no source file; the new tests pin this existing behaviour:
 
 ### Open Points
 
-- [ ] `[question-serializer-import]` `serializer.ts` assigns `module.exports`, so a typed import is not available; `require("./serializer")` returns `any` and `@typescript-eslint/no-var-requires` warns. Pick the load that keeps Critical Rule 5 (no `any` in fixtures) and a clean `pnpm lint`.
+- [x] `[question-serializer-import]` `serializer.ts` assigns `module.exports`, so a typed import is not available; `require("./serializer")` returns `any` and `@typescript-eslint/no-var-requires` warns. Decided 2026-12-18 (jwloka): load it with `jest.requireActual<DomSerializer>("./serializer")`, which types the export as `DomSerializer` without `any` and without a `require` call.
 - [ ] `[decision-create-serializer-options]` The spec pins that `createSerializer` ignores `options`. Changing that is a behaviour change for a separate plan; this one documents it only.
 
 ## Slices
