@@ -7,6 +7,7 @@
 - **State:** Draft
 - **Type:** feature
 - **Issue:** #8
+- **Assignee:** jwloka
 - **Review:** in-session
 - **Impl:** same branch
 - **Shape:** A — build configuration and package manifest; a technology expert
