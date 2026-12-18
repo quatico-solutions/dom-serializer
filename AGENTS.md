@@ -67,6 +67,7 @@ Serializes a complete DOM structure, including shadow DOM and slotted content, i
 - **Tracker:** github-issues
 - **CI:** github-actions
 - **Worktree root:** .worktrees
+- **Board port:** 7778
 - **Worker command:** PLOT_UNATTENDED=1 plot-worker-loop.sh
 - **Commit style:** arlo (letter, space, subject: `e Upgrades version to 0.6.3`; the colon form `E: …` is also valid)
 
