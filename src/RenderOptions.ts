@@ -49,7 +49,7 @@ export interface RenderOptions {
     filterTags?: string[];
 
     /**
-     * Flag to filter comment out of the snapshot; defaults to false.
+     * Flag to filter comments out of the snapshot; defaults to true.
      */
     filterComments?: boolean;
 
