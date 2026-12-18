@@ -30,6 +30,8 @@
         ".idea",
         "TODO.md",
         "CLAUDE.md",
+        ".claude",
+        ".plot",
         "**/.storybook",
         ".vscode",
         "**/coverage",

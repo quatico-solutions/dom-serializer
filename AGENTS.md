@@ -55,3 +55,25 @@ Serializes a complete DOM structure, including shadow DOM and slotted content, i
 
 - `createSerializer(options)` ignores its options and returns a default `DomSerializer`.
 - `bin/` is build output and git-ignored; never edit it.
+
+## Plot Config
+
+- **Branch prefixes:** idea/, feature/, bug/, docs/, infra/
+- **Plan directory:** docs/plans/
+- **Active index:** docs/plans/active/
+- **Delivered index:** docs/plans/delivered/
+- **Definition of Done:** lint, test, build, license:check
+- **Git host:** github
+- **Tracker:** github-issues
+- **CI:** github-actions
+- **Worktree root:** .worktrees
+- **Worker command:** PLOT_UNATTENDED=1 plot-worker-loop.sh
+- **Commit style:** arlo (letter, space, subject: `e Upgrades version to 0.6.3`; the colon form `E: …` is also valid)
+
+<!-- Written by /plot-init.
+     Definition of Done: confirmed
+     Git host: the remote
+     CI: confirmed
+     Commit style: corrected by hand — the probe proposed arlo-colon from 2 of 68 subjects; 45 of 62 non-merge subjects use the space form
+     Tracker: github-issues carries no base URL — issue operations answer unaskable until one is added
+-->
