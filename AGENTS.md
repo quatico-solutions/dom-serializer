@@ -37,19 +37,10 @@ Serializes a complete DOM structure, including shadow DOM and slotted content, i
 - [ ] `Release-Notes.md` has an entry for user-visible changes
 - [ ] Commit message uses Arlo notation (`F`, `B`, `r`, `t`, `d`, `e`, …; see the `commit-notation` skill)
 
-## Architecture
+## Where to Find More
 
-- Flat `src/`: one exported function per file, with its spec beside it (`renderX.ts` + `renderX.spec.ts`).
-- Call chain: `renderToString` → `renderElement` → `renderAttributes`, `renderShadowContent`, `renderChildren` → `renderNodes` → `renderNode`; `renderSlot` handles `slottedContent`.
-- `renderToString` applies all option defaults and returns `""` for anything that is not an element node.
-- `serializer.ts` is the Jest entry point (`module.exports = new DomSerializer()`); `DomSerializer.test()` accepts any value with `hasChildNodes`.
-- Tests run in jsdom and assert with `toMatchInlineSnapshot`.
-
-## Release Process
-
-1. Move `[Unreleased]` entries to a new `## [x.y.z] - YYYY-MM-DD` section in `Release-Notes.md`.
-2. Bump `version` in `package.json` (commit: `e Upgrades version to x.y.z`).
-3. Push a tag `vx.y.z`. The `npm-publish.yml` workflow builds, creates the GitHub release from the release notes, and publishes to npm.
+- Source layout, render call chain, Jest entry point, test setup → `docs/rules/architecture.md`
+- Releasing a version (release notes, version bump, tag, npm publish) → `docs/rules/release.md`
 
 ## Important Notes
 
@@ -68,6 +59,8 @@ Serializes a complete DOM structure, including shadow DOM and slotted content, i
 - **CI:** github-actions
 - **Worktree root:** .worktrees
 - **Board port:** 7778
+- **People:** jwloka = Jan Wloka
+- **Fleet label:** com.plot-pm.fleetd.dom-serializer
 - **Worker command:** PLOT_UNATTENDED=1 plot-worker-loop.sh
 - **Idea command:** PLOT_UNATTENDED=1 CLAUDE_CODE_AUTO_COMPACT_WINDOW=200000 claude -p --model sonnet ${PLOT_AGENT_SETTINGS:+--settings "$PLOT_AGENT_SETTINGS"} --strict-mcp-config --permission-mode bypassPermissions
 - **Implement command:** PLOT_UNATTENDED=1 CLAUDE_CODE_AUTO_COMPACT_WINDOW=200000 claude -p --model opus ${PLOT_AGENT_SETTINGS:+--settings "$PLOT_AGENT_SETTINGS"} --strict-mcp-config --permission-mode bypassPermissions
