@@ -1,0 +1,1 @@
+../2026-12-18-test-coverage-for-serializer-entry-points.md
