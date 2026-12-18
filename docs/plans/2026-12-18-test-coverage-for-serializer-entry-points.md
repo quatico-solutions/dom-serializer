@@ -4,7 +4,7 @@
 
 ## Status
 
-- **State:** Approved
+- **State:** Delivered
 - **Type:** infra
 - **Sprint:** ship-0-6-4
 - **Assignee:** jwloka
@@ -12,6 +12,7 @@
 - **Impl:** own branches
 - **Approved:** 2026-12-18, jwloka, in-session
 - **Started:** 2026-12-18, Jan Wloka, `infra/serializer-entry-point-specs`
+- **Delivered:** 2026-12-18
 
 ## Changelog
 
