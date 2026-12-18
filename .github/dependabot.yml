@@ -1,0 +1,18 @@
+# Opens pull requests that move the SHA-pinned workflow actions to new releases.
+version: 2
+updates:
+    - package-ecosystem: github-actions
+      directory: /
+      schedule:
+          interval: weekly
+      cooldown:
+          # Propose a release only after it has been public for 7 days
+          default-days: 7
+      groups:
+          # One pull request per week for all action updates
+          github-actions:
+              patterns:
+                  - "*"
+      commit-message:
+          # Arlo notation: Dependabot writes "e: Bump ..."
+          prefix: e
