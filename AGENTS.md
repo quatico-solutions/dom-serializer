@@ -13,7 +13,7 @@ Serializes a complete DOM structure, including shadow DOM and slotted content, i
 
 1. **NEVER change rendered output without a test.** Every change to markup, indentation, or line breaks breaks consumer snapshots. Add or update an inline snapshot in the matching `*.spec.ts` and add a `Release-Notes.md` entry.
 2. **NEVER run `pnpm test:update-snapshots` to make a failing test pass.** Read the snapshot diff first; update snapshots only when the new output is intended.
-3. **ALWAYS add the MIT license header** to every new `.ts`, `.js`, and `.md` file. Run `pnpm license:add` to insert it.
+3. **ALWAYS add the MIT license header** to every new `.ts`, `.js`, and `.md` file, except `CLAUDE.md`, `.claude/` and `.plot/` (excluded in `license-config.json`). Run `pnpm license:add` to insert it.
 4. **ALWAYS keep defaults in sync** across `renderToString.ts` (source of truth), the JSDoc in `RenderOptions.ts`, and the option list in `README.md`.
 5. **NEVER use `any` casts in test fixtures.** Build fixtures with `create()` from `src/custom-element.ts`.
 6. **ALWAYS log user-visible changes** under `## [Unreleased]` in `Release-Notes.md` (keep-a-changelog; Feature :sparkles: / Improvement :gift_heart: / Bugfix :pill:).
@@ -74,6 +74,4 @@ Serializes a complete DOM structure, including shadow DOM and slotted content, i
      Definition of Done: confirmed
      Git host: the remote
      CI: confirmed
-     Commit style: corrected by hand — the probe proposed arlo-colon from 2 of 68 subjects; 45 of 62 non-merge subjects use the space form
-     Tracker: github-issues carries no base URL — issue operations answer unaskable until one is added
--->
+     Commit style: corrected by hand — the probe proposed arlo-colon from 2 of 68 subjects; 45 of 62 non-merge subjects use the space form-->
