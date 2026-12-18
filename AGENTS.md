@@ -56,6 +56,7 @@ Serializes a complete DOM structure, including shadow DOM and slotted content, i
 - **Definition of Done:** lint, test, build, license:check
 - **Git host:** github
 - **Tracker:** github-issues
+- **Sprint owner:** plot
 - **CI:** github-actions
 - **Worktree root:** .worktrees
 - **Board port:** 7778
