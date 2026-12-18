@@ -4,7 +4,7 @@
 
 ## Status
 
-- **State:** Approved
+- **State:** Delivered
 - **Type:** bug
 - **Sprint:** ship-0-6-4
 - **Issue:** #8
@@ -15,6 +15,7 @@
 - **Rounds:** 1
 - **Approved:** 2026-12-18, jwloka, in-session
 - **Started:** 2026-12-18, Jan Wloka, `bug/declare-tslib-runtime-dependency`
+- **Delivered:** 2026-12-18
 
 ## Changelog
 
