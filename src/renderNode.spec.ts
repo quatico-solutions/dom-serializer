@@ -53,4 +53,26 @@ describe("renderNode", () => {
 
         expect(actual).toBe("target");
     });
+
+    it("yields comment markup with comment node and filterComments false", () => {
+        const target = document.createComment("note");
+
+        const actual = renderNode(target, {
+            indent: "",
+            diffable: true,
+            shadowDepth: 0,
+            shadowRoots: "declarative",
+            filterComments: false,
+        });
+
+        expect(actual).toBe("<!--note-->");
+    });
+
+    it("yields empty string with comment node and default filterComments", () => {
+        const target = document.createComment("note");
+
+        const actual = renderNode(target, { indent: "", diffable: true, shadowDepth: 0, shadowRoots: "declarative" });
+
+        expect(actual).toBe("");
+    });
 });
