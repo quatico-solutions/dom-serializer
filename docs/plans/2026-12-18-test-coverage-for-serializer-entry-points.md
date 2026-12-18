@@ -11,6 +11,7 @@
 - **Review:** in-session
 - **Impl:** own branches
 - **Approved:** 2026-12-18, jwloka, in-session
+- **Started:** 2026-12-18, Jan Wloka, `infra/serializer-entry-point-specs`
 
 ## Changelog
 
