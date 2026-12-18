@@ -8,6 +8,20 @@ import { create } from "./custom-element";
 import { renderToString } from "./renderToString";
 
 describe("renderToString()", () => {
+    it("returns empty string for text node", () => {
+        const target = document.createTextNode("text");
+
+        const actual = renderToString(target);
+
+        expect(actual).toBe("");
+    });
+
+    it("returns empty string for null", () => {
+        const actual = renderToString(null);
+
+        expect(actual).toBe("");
+    });
+
     it("returns outerHTML for single element", () => {
         const target = create("div", false).root();
 
