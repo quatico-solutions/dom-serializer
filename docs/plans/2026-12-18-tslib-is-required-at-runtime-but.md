@@ -87,7 +87,7 @@ Do not check for `node_modules/tslib`: npm hoists it, pnpm stores it under `.pnp
 
 ## Slices
 
-### Declare tslib (Branch: bug/declare-tslib-runtime-dependency)
+### Declare tslib (Branch: bug/declare-tslib-runtime-dependency, PR: #9)
 
 - `bug/declare-tslib-runtime-dependency` — Add `tslib` to `dependencies` with pnpm 9, replace the Bugfix `TBD` line in `Release-Notes.md`, verify red then green with the smoke test <!-- builds: tslib runtime dependency in package.json -->
 
