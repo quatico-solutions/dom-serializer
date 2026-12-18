@@ -10,7 +10,7 @@
 - **Issue:** #8
 - **Assignee:** jwloka
 - **Review:** in-session
-- **Impl:** same branch
+- **Impl:** own branches
 - **Shape:** A — build configuration and package manifest; a technology expert
 - **Rounds:** 1
 - **Approved:** 2026-12-18, jwloka, in-session
@@ -51,13 +51,13 @@ A third option, replacing the default import and export of `createSerializer` wi
 
 ### Steps
 
-1. Keep the branch on `main`. Merge commit `8b770eb` brings in `ad0731f`, which adds `docs/plans` to the license-check ignore list, and the `docs/rules/` spokes.
+1. Cut `bug/declare-tslib-runtime-dependency` from `main`, which carries `ad0731f` (`docs/plans` in the license-check ignore list) and the `docs/rules/` spokes.
 2. Pack the current tree (`npx pnpm@9 build`, `npx pnpm@9 pack`) and run the smoke test below against it. The main-entry `require` must fail in each consumer. This is the red run.
 3. Run `npx pnpm@9 add tslib@^2`. Use pnpm 9: CI installs with `pnpm/action-setup` version 9 and `--frozen-lockfile`, and the local pnpm is 12.
 4. In `Release-Notes.md` `## [Unreleased]`, replace the line `- Bugfix :pill:: TBD` with the Changelog line above. Leave the other two `TBD` lines for the release.
 5. Pack again and run the smoke test. The main-entry `require` must succeed in each consumer. This is the green run.
 6. Run the Definition of Done: `pnpm lint`, `pnpm test`, `pnpm build`, `pnpm license:check`.
-7. Commit as `B Declare tslib as a runtime dependency` with `#8` on the last line, and open one PR that carries the plan and the change.
+7. Commit as `B Declare tslib as a runtime dependency` with `#8` on the last line, and open a PR from `bug/declare-tslib-runtime-dependency` into `main`.
 
 ### Smoke test
 
@@ -86,14 +86,14 @@ Do not check for `node_modules/tslib`: npm hoists it, pnpm stores it under `.pnp
 
 ## Slices
 
-### Declare tslib (Branch: feature/tslib-is-required-at-runtime-but)
+### Declare tslib (Branch: bug/declare-tslib-runtime-dependency)
 
-- `feature/tslib-is-required-at-runtime-but` — Add `tslib` to `dependencies` with pnpm 9, replace the Bugfix `TBD` line in `Release-Notes.md`, verify red then green with the smoke test <!-- builds: tslib runtime dependency in package.json -->
+- `bug/declare-tslib-runtime-dependency` — Add `tslib` to `dependencies` with pnpm 9, replace the Bugfix `TBD` line in `Release-Notes.md`, verify red then green with the smoke test <!-- builds: tslib runtime dependency in package.json -->
 
 ## Notes
 
 - Source: https://github.com/quatico-solutions/dom-serializer/issues/8.
 - Panel round 1: `.plot/panels/2026-12-18-tslib-is-required-at-runtime-but/panel.md` (unanimous amend; this version applies the amendments).
-- The branch keeps its `feature/` prefix although the Type is `bug`: the issue comment, the board card and the pushed ref name it.
+- The plan was drafted and reviewed on `feature/tslib-is-required-at-runtime-but`. The implementation slice runs on `bug/declare-tslib-runtime-dependency`, so the fleet can dispatch it (`Impl: own branches`).
 - Out of scope, worth an issue: `tsconfig.json` `include: ["src/*.ts"]` compiles the specs, so the tarball ships `bin/*.spec.js`, `bin/*.spec.d.ts` and `bin/tsconfig.tsbuildinfo`. `Release-Notes.md` heading `## [0.6.3]- 2024-08-17` lacks a space before the dash.
 - Possible follow-up: a CI step that packs the package and requires the main entry in a pnpm consumer, so that a future undeclared runtime import fails the PR.
