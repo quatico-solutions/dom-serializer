@@ -6,6 +6,7 @@
 
 - **State:** Approved
 - **Type:** infra
+- **Sprint:** ship-0-6-4
 - **Assignee:** jwloka
 - **Review:** in-session
 - **Impl:** same branch
