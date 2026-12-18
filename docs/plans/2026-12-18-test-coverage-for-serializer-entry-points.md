@@ -4,11 +4,12 @@
 
 ## Status
 
-- **State:** Draft
+- **State:** Approved
 - **Type:** infra
 - **Assignee:** jwloka
 - **Review:** in-session
 - **Impl:** same branch
+- **Approved:** 2026-12-18, jwloka, in-session
 
 ## Changelog
 
