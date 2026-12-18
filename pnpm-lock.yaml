@@ -7,6 +7,10 @@ settings:
 importers:
 
   .:
+    dependencies:
+      tslib:
+        specifier: ^2
+        version: 2.6.2
     devDependencies:
       '@types/jest':
         specifier: ^29.5.12

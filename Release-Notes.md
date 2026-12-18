@@ -16,7 +16,7 @@ Release notes follow the [keep a changelog](https://keepachangelog.com/en/1.0.0/
 
 - Feature :sparkles:: TBD
 - Improvement :gift_heart:: TBD
-- Bugfix :pill:: TBD
+- Bugfix :pill:: The package declares `tslib` in `dependencies`, so `import … from "@quatico/dom-serializer"` works under npm, pnpm, Yarn PnP and bundlers without `tslib` in the consumer project (issue #8).
 
 ## [0.6.3]- 2024-08-17
 
