@@ -29,6 +29,7 @@
         ".git",
         ".idea",
         "TODO.md",
+        "CLAUDE.md",
         "**/.storybook",
         ".vscode",
         "**/coverage",
