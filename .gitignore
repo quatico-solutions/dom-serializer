@@ -36,3 +36,6 @@ storybook-static
 # scattered beside the checkout. They are CHECKOUTS — every one is re-creatable
 # with `git worktree add`, and none of them is content this repo carries.
 .worktrees/
+
+# Plot runtime state (board pid, cached host readings); rewritten on every board start.
+.plot/state/
