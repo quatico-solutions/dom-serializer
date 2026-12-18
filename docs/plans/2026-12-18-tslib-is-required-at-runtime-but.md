@@ -14,6 +14,7 @@
 - **Shape:** A — build configuration and package manifest; a technology expert
 - **Rounds:** 1
 - **Approved:** 2026-12-18, jwloka, in-session
+- **Started:** 2026-12-18, Jan Wloka, `bug/declare-tslib-runtime-dependency`
 
 ## Changelog
 
