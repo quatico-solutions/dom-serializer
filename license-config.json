@@ -32,6 +32,8 @@
         "CLAUDE.md",
         ".claude",
         ".plot",
+        ".worktrees",
+        "docs/plans",
         "**/.storybook",
         ".vscode",
         "**/coverage",
