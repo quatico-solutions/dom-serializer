@@ -4,7 +4,7 @@
 
 ## Status
 
-- **State:** Draft
+- **State:** Approved
 - **Type:** bug
 - **Issue:** #8
 - **Assignee:** jwloka
@@ -12,6 +12,7 @@
 - **Impl:** same branch
 - **Shape:** A — build configuration and package manifest; a technology expert
 - **Rounds:** 1
+- **Approved:** 2026-12-18, jwloka, in-session
 
 ## Changelog
 
