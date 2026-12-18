@@ -50,6 +50,8 @@ The plan changes no source file; the new tests pin this existing behaviour:
 
 ## Slices
 
+### Entry-point specs (Branch: infra/test-coverage-for-serializer-entry-points)
+
 - `infra/test-coverage-for-serializer-entry-points` — Add `DomSerializer.spec.ts`, `createSerializer.spec.ts`, `serializer.spec.ts` and the two missing cases in `renderToString.spec.ts` and `renderNode.spec.ts` <!-- builds: DomSerializer.spec.ts, createSerializer.spec.ts, serializer.spec.ts -->
 
 ## Notes
