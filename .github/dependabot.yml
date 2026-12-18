@@ -5,6 +5,9 @@ updates:
       directory: /
       schedule:
           interval: weekly
+      cooldown:
+          # Propose a release only after it has been public for 7 days
+          default-days: 7
       groups:
           # One pull request per week for all action updates
           github-actions:
